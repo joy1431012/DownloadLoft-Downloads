@@ -1,21 +1,21 @@
-FetchShelf License
+DownloadLoft License
 Copyright (c) 2026 joy1431012. All rights reserved.
 
-You may download, install and use FetchShelf free of charge, for personal
+You may download, install and use DownloadLoft free of charge, for personal
 or business use, on any number of computers.
 
 You may not, without written permission from the copyright holder:
-- sell, rent or sublicense FetchShelf;
-- publish a modified copy, or publish FetchShelf under another name;
-- copy FetchShelf's own code, name, icon or design into another product;
+- sell, rent or sublicense DownloadLoft;
+- publish a modified copy, or publish DownloadLoft under another name;
+- copy DownloadLoft's own code, name, icon or design into another product;
 - upload the installer to other sites. Please link to the official download
   page instead.
 
-These terms cover only the parts of FetchShelf written for FetchShelf. The
+These terms cover only the parts of DownloadLoft written for DownloadLoft. The
 third-party components listed in THIRD-PARTY.txt
 stay under their own licenses. Nothing here limits the rights those
 licenses give you, or rights you have by law.
 
-FetchShelf is provided "as is", without warranty of any kind. To the extent
+DownloadLoft is provided "as is", without warranty of any kind. To the extent
 the law allows, the copyright holder is not liable for any damage or loss
 of data arising from its use.

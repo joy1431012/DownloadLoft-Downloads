@@ -1,6 +1,6 @@
-FetchShelf uses these separate open-source programs, downloaded from their
+DownloadLoft uses these separate open-source programs, downloaded from their
 official releases the first time you download a video. They run on their own
-and are not part of FetchShelf.
+and are not part of DownloadLoft.
 
   yt-dlp    The Unlicense            https://github.com/yt-dlp/yt-dlp
   FFmpeg    GNU GPL version 3        https://github.com/yt-dlp/FFmpeg-Builds
